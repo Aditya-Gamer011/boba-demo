@@ -18,4 +18,9 @@ body{
 button{
     display:block;
     margin:auto;
+    height: 30px;
+}
+a:hover{
+    color: purple;
+
 }
